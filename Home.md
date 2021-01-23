@@ -1,1 +1,1 @@
-Welcome to the OrchardCore.Commentator wiki!
+Welcome to the Commentator.OrchardCore wiki!
